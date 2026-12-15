@@ -1,21 +1,21 @@
-# Website audit and action plan
+# Website Audit and Action Plan
 
-Keep the summary suitable for the website owner. Include the most important actions and link to supporting evidence where useful. Remove unused sections or rows.
+Tell the site owner what to fix first and why. Link to the evidence and delete any rows or sections you don’t need.
 
 - **Site and date** [site, environment, review date]
-- **Goal** [visitor action or business outcome]
-- **Scope** [pages, templates, devices, journeys, and data period]
-- **Summary** [what works, what matters most to fix, and why]
+- **Goal** [what visitors need to do or what the business wants to improve]
+- **Scope** [pages, templates, devices, tasks, and dates covered]
+- **Summary** [what’s working and what needs attention first]
 
-## Priority actions
+## Priority Actions
 
-Order by visitor or business impact, effort, and evidence. Use high, medium, or low for impact and effort. Label evidence **Measured**, **Observed**, **Hypothesis**, or **Not checked**.
+Consider who’s affected, how much work the fix takes, and how sure you are. Rate impact and effort high, medium, or low. Label the evidence **Measured**, **Observed**, **Hypothesis**, or **Not checked**.
 
-| Priority | Finding and visitor impact | Evidence and affected pages | Impact / effort | Recommended action and owner | Verification |
+| Priority | Problem and who it affects | Evidence | Impact / effort | Fix and owner | How to check the fix |
 | --- | --- | --- | --- | --- | --- |
-| [1] | [plain-language finding and consequence] | [label, URL or journey, method, conditions, date or data period, artifact] | [high / low] | [action and responsible person or team] | [observable success condition] |
+| [1] | [what happens and why it matters] | [label, page or task, method, conditions, date or data period, link] | [high / low] | [what to change and who will do it] | [what should happen after the fix] |
 
-## Decisions and coverage gaps
+## Decisions and Open Questions
 
-- **Decision needed** [change, trade-off, owner, and any live approval needed]
-- **Coverage gap** [what could not be verified, why, and how to check it]
+- **Decision needed** [what to decide, who decides, and whether live changes need approval]
+- **Still to check** [what you couldn’t verify, why, and what would let you check it]
