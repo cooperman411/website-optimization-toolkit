@@ -4,7 +4,9 @@ Tell the site owner what to fix first and why. Link to the evidence and delete a
 
 - **Site and date** [site, environment, review date]
 - **Goal** [what visitors need to do or what the business wants to improve]
-- **Scope** [pages, templates, devices, tasks, and dates covered]
+- **Audit mode** [Quick Audit or Comprehensive Audit]
+- **Scope** [agreed scope and actual sample of pages, templates, devices, tasks, and dates]
+- **Access and tools** [methods and data used, access limits, and checks to follow up]
 - **Summary** [what’s working and what needs attention first]
 
 ## Priority Actions
@@ -14,6 +16,11 @@ Consider who’s affected, how much work the fix takes, and how sure you are. Ra
 | Priority | Problem and who it affects | Evidence | Impact / effort | Fix and owner | How to check the fix |
 | --- | --- | --- | --- | --- | --- |
 | [1] | [what happens and why it matters] | [label, page or task, method, conditions, date or data period, link] | [high / low] | [what to change and who will do it] | [what should happen after the fix] |
+
+## AI Discoverability
+
+- **Technical checks** [robots.txt, crawler policy by purpose, llms.txt, and source versus rendered content]
+- **Visibility samples** [if in scope, product, prompt, date, market, observed mentions, and cited URLs]
 
 ## Decisions and Open Questions
 
