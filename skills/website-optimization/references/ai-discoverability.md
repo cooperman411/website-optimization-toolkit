@@ -12,6 +12,20 @@ Compare the record with the website, relevant business profiles, maps, directori
 
 Improve useful, original content that answers real customer questions. Link to supporting evidence and keep important facts in accessible text. Use appropriate structured data that matches visible content. Seek genuine editorial coverage and customer feedback; do not fabricate reviews, endorsements, citations or mentions.
 
+### Platform checklist
+
+For businesses with a public listing or local presence, check Google Business Profile and Google Maps, Bing Places and Bing Maps, Apple Business Connect and Apple Maps, Yelp, and Facebook. Record each as checked, missing, not applicable, or not checked (with reason). Compare public details with the approved facts. Do not infer ownership or verification status from a public listing.
+
+Where applicable, also check Tripadvisor, Wikidata and Wikipedia (subject to their eligibility, sourcing and conflict-of-interest rules), industry-specific directories, relevant publications, tourism boards, destination marketing organizations, chambers of commerce and partner sites. Do not create encyclopedia entries solely for promotion.
+
+### Hospitality and travel examples
+
+For hotels, resorts and other accommodation providers, include relevant travel discovery and distribution sources: Google Hotels, Tripadvisor, Booking.com, Expedia, Hotels.com, major brand or collection websites, and relevant regional tourism and travel directories. Select additional channels by market and property type.
+
+Compare property name, address, coordinates, phone, official booking URL, property type, room types, amenities, accessibility features, check-in and check-out times, parking, pet policies, resort or destination fees, dining, meeting and wedding facilities, and current photographs where relevant. Distinguish property-wide facts from room-specific details. Check rates, taxes, availability and cancellation terms only for matching dates, occupancy, room and rate conditions; do not assume differences indicate errors. Use authorized distribution or hotel management data when available. Flag discrepancies for the responsible owner or distribution partner.
+
+For restaurants, attractions and venues, check opening hours, location, reservation or ticket links, accessibility, and relevant menus or event details. For independent hotels, prioritize accurate direct booking links and consistent property identity across channels.
+
 ## Benchmark visibility
 
 Agree on markets, languages, audience and a fixed set of branded, unbranded discovery, comparison and factual prompts. Choose relevant AI products and a small set of comparable competitors. Record exact prompts, product/model when shown, date, market, search mode, session conditions, response and cited URLs. Use fresh sessions where practical and repeat samples when resources permit. Do not invent responses for inaccessible products.
