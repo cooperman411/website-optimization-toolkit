@@ -61,6 +61,8 @@ Use the checks that fit the agreed mode and scope. Record the page or task, envi
 3. Compare the HTML in the HTTP response with the rendered page. Check whether primary text and links are available in each view. Note missing content, JavaScript or interaction requirements, and login or consent barriers. A browser test shows what that browser can read. Use authorized logs or provider tools for evidence of crawler access when available.
 4. Report technical discoverability on its own. Access can make content available for retrieval. Each AI product decides what to surface or cite. If visibility is in scope, record any observed mentions or citations with the product, prompt, date, market if known, and cited URLs. Treat each response as one sample. [AI and Crawler Guidance](references/resources.md#ai-and-crawler-guidance)
 
+For a broader GEO/AEO review, use [Business AI Discoverability](references/ai-discoverability.md). In a Quick Audit, spot-check key public facts and relevant external sources. In a Comprehensive Audit with AI visibility in scope, establish approved facts, compare external sources, benchmark AI responses and competitors, and record accuracy, citations and follow-up measures in the [AI Visibility Scorecard](assets/ai-visibility-scorecard.md). Keep all external changes subject to approval.
+
 ## Prioritize and Recommend
 
 - Name the pages or tasks affected and explain what the problem means for visitors or the business. Rate impact and effort as high, medium, or low. Label the evidence and explain what’s uncertain. Name who should make the change and how they’ll check it.
