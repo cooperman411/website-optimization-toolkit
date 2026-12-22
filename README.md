@@ -29,6 +29,10 @@ The skill starts by checking what it can access. It uses the browser, site files
 
 The audit covers design, content, conversion, search and local listings, AI discoverability, structured data, speed, accessibility, security, privacy, functionality, and analytics. Report which pages and tasks you checked. Automated scans cover part of the work. Search and AI providers decide which pages to index, surface, or cite.
 
+## Business AI Discoverability
+
+For a deeper GEO/AEO review, use the [Business AI Discoverability guide](skills/website-optimization/references/ai-discoverability.md) and [AI Visibility Scorecard](skills/website-optimization/assets/ai-visibility-scorecard.md). Establish approved business facts, check external sources, benchmark AI answers and competitors, and measure changes over time. No paid platform is required.
+
 ## License
 
 Cooperman411 licenses the toolkit's original instructions and templates under the [MIT License](LICENSE). Upstream skills and tools have their own authors and licenses. Follow those licenses and keep any required notices if you reuse their material. [Upstream Skills and Licenses](skills/website-optimization/references/resources.md#upstream-skills)
